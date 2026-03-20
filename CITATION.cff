@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "genome-metadata-toolkit"
+version: 1.0.0
+date-released: "2026-03-20"
+authors:
+  - family-names: "Leão"
+    given-names: "Pedro"
+repository-code: "https://github.com/Pedrolleao/genome-metadata-toolkit"
+abstract: >
+  A suite of Python command-line tools for retrieving NCBI genome
+  assembly metadata, taxonomic lineages, and running both together
+  in a unified pipeline.
+keywords:
+  - bioinformatics
+  - ncbi
+  - taxonomy
+  - genomics
+  - metagenomics
+license: MIT

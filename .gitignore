@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Cache / data directories
+assembly_data/
+taxonkit_data/
+*.db
+
+# NCBI taxonomy dumps
+taxdump.tar.gz
+nodes.dmp
+names.dmp
+merged.dmp
+delnodes.dmp
+
+# Large result files (use examples/ instead)
+results.tsv
+assembly_metadata.tsv
+taxonomy_lineage.tsv
+combined.tsv
+
+# Legacy directories
+Thermo-Results/
+taxonkit-master/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Distribution / packaging
+*.whl
+*.tar.gz
+MANIFEST

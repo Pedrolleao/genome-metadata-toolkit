@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genome-metadata-toolkit"
+version = "1.0.0"
+description = "NCBI genome assembly metadata, taxonomy lineage, and unified pipeline tools"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = ["requests>=2.28"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+
+[project.optional-dependencies]
+progress = ["tqdm>=4.60"]
+dev = ["pytest>=7", "tqdm>=4.60"]
+
+[project.scripts]
+assembly-meta = "pyassembly.cli:main"
+taxonkit       = "pytaxonkit.cli:main"
+pipeline       = "pypipeline.cli:main"
+
+[project.urls]
+Homepage  = "https://github.com/Pedrolleao/genome-metadata-toolkit"
+Issues    = "https://github.com/Pedrolleao/genome-metadata-toolkit/issues"
+
+[tool.setuptools.packages.find]
+where   = ["assembly_meta", "taxonkit", "pipeline"]
+include = ["pyassembly*", "pytaxonkit*", "pypipeline*"]
