@@ -3,8 +3,6 @@
 A suite of Python command-line tools for retrieving NCBI genome assembly metadata, taxonomic lineages, and running both together in a unified pipeline.
 
 [![CI](https://github.com/Pedrolleao/genome-metadata-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Pedrolleao/genome-metadata-toolkit/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/genome-metadata-toolkit.svg)](https://pypi.org/project/genome-metadata-toolkit/)
-[![Python](https://img.shields.io/pypi/pyversions/genome-metadata-toolkit.svg)](https://pypi.org/project/genome-metadata-toolkit/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ---
